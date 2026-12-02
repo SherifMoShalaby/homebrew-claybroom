@@ -1,6 +1,6 @@
 cask "claybroom" do
-  version "0.1.14"
-  sha256 "fa89591f15cf4d3fc2475d0b9998fe3ffb7a7c655f705bd2465c1aefc710d879"
+  version "0.1.15"
+  sha256 "0d32af516c338becc5f73a642893854e3828ae5939796f55f5703e5f49eb35b4"
 
   url "https://github.com/SherifMoShalaby/claybroom/releases/download/v#{version}/Claybroom-v#{version}.dmg"
   name "Claybroom"
